@@ -16,7 +16,7 @@ You will use simulated seismometer data and the corresponding NN force on the mi
 
 <h3>Outputs</h3>
 
-Replication of the Wiener filter and convolutional baselines of [2]. Comparison of alternative neural network architectures and their compressed versions in terms of mitigation performance, model size and computational cost. A documented code repository extending the group’s benchmark, and a recommendation of the best architecture and compression settings.
+Replication of the Wiener filter and convolutional baselines of [2]. Comparison of alternative neural network architectures and their compressed versions in terms of mitigation performance, model size and computational cost. A documented code repository and jupyter notebook extending the group's benchmark, and a recommendation of the best architecture and compression settings. If the validation yields state-of-the-art results and if time permits, the publication and presentation of the results in an international conference.
 
 <h4>Prerequisites</h4>
 
