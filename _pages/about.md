@@ -56,7 +56,7 @@ My research vision centers on developing sustainable, low-power, intelligent sys
 <ul>
   <li><strong>Journal Reviewer</strong>
     <ul>
-      <li>| <a href='https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9078688'>IEEE Transactions on Artificial Intelligence</a> <a href='https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5503868'>IEEE Journal on Emerging and Selected Topics in Circuits and Systems</a> | <a href='https://www.sciencedirect.com/journal/sensors-and-actuators-a-physical'>Elsevier Sensors and Actuators A: Physical</a> | <a href='https://www.sciencedirect.com/journal/journal-of-systems-architecture'>Elsevier Journal of Systems Architecture (JSA)</a> | </li>
+      <li>| <a href='https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9078688'>IEEE Transactions on Artificial Intelligence</a> | <a href='https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5503868'>IEEE Journal on Emerging and Selected Topics in Circuits and Systems</a> | <a href='https://www.sciencedirect.com/journal/sensors-and-actuators-a-physical'>Elsevier Sensors and Actuators A: Physical</a> | <a href='https://www.sciencedirect.com/journal/journal-of-systems-architecture'>Elsevier Journal of Systems Architecture (JSA)</a> | </li>
     </ul>
   </li>
 </ul>
